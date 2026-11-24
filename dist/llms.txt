@@ -46,4 +46,4 @@
 - [Privacy Policy](https://porchmath.com/privacy/)
 - [Contact](https://porchmath.com/contact/)
 
-Other languages: [/es/](https://porchmath.com/es/) [/pt/](https://porchmath.com/pt/) [/fr/](https://porchmath.com/fr/) [/de/](https://porchmath.com/de/) [/it/](https://porchmath.com/it/) [/id/](https://porchmath.com/id/) [/vi/](https://porchmath.com/vi/) [/ja/](https://porchmath.com/ja/)
+Other languages: [/es/](https://porchmath.com/es/) [/it/](https://porchmath.com/it/)

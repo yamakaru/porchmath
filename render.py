@@ -39,7 +39,17 @@ NOTES={
 import os,json,html
 import calcjs as CJ
 GSC='<meta name="google-site-verification" content="tUSgNieMfnEGtYO6ftaOrCspkGS1s--0r4vVz2ilGL8" /><meta name="google-site-verification" content="doQNKQ0GzOOrZPbvlmvywtIc4CJyNgohgk_whM_nl4k" />'
-INDEXNOW_KEY="8ec75cf5be6140d1a2450286c210fb1c"
+def load_indexnow_key():
+    k = (os.environ.get("INDEXNOW_KEY") or "").strip()
+    if k:
+        return k
+    fp = ".indexnow_key"
+    if os.path.isfile(fp):
+        k = open(fp, encoding="utf-8").read().strip()
+        if k:
+            return k
+    raise SystemExit("Missing IndexNow key: set INDEXNOW_KEY or create .indexnow_key (gitignored)")
+INDEXNOW_KEY = load_indexnow_key()
 CATC={"Concrete & masonry":("#b45309","#fef3c7"),"Interior":("#1d4ed8","#dbeafe"),"Outdoor & yard":("#15803d","#dcfce7")}
 ICON={"Concrete & masonry":'<path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/>',
 "Interior":'<path d="M4 4h12v5H4zM16 6h3v6h-9v3M10 15v5"/>',
@@ -106,18 +116,38 @@ open("dist/_redirects","w").write("/en    /    301\n/en/   /    301\n/en/*  /:sp
 
 # Host canonicalisation: *.pages.dev and www -> apex (301, path + query preserved)
 TOOLSET=[d for d in os.listdir("dist") if os.path.exists(f"dist/{d}/index.html") and d not in ("about","privacy","contact","how-we-test")]
-open("dist/_worker.js","w").write(open("ev_worker.js").read()+"\nconst TOOLS=new Set("+json.dumps(sorted(TOOLSET))+");"+"""
+_worker=(
+    open("ev_worker.js").read()
+    +"\nconst TOOLS=new Set("+json.dumps(sorted(TOOLSET))+");"
+    +"\nconst INDEXNOW_PATH="+json.dumps("/"+INDEXNOW_KEY+".txt")+";"
+    +"\nconst INDEXNOW_KEY="+json.dumps(INDEXNOW_KEY)+";"
+    +"""
 function stripEn(u){const p=u.pathname;if(p==='/en'||p==='/en/'||p.startsWith('/en/'))return (p.slice(3)||'/')+u.search}
 export default{async fetch(req,env){
   const u=new URL(req.url),h=u.hostname,apex=new URL('"""+SITE+"""').hostname,en=stripEn(u);
   const off=h!==apex&&h!=='localhost'&&(h.endsWith('.pages.dev')||h==='www.'+apex);
-  if(off) return Response.redirect('"""+SITE+"""'+(en||(u.pathname+u.search)),301);
+  if(off){
+    if(u.pathname===INDEXNOW_PATH){
+      try{
+        const asset=await env.ASSETS.fetch(req);
+        if(asset&&asset.status===200){
+          const headers=new Headers(asset.headers);
+          if(!(headers.get('content-type')||'').toLowerCase().startsWith('text/plain')) headers.set('content-type','text/plain; charset=utf-8');
+          return new Response(asset.body,{status:200,headers});
+        }
+      }catch(e){}
+      return new Response(INDEXNOW_KEY,{status:200,headers:{'content-type':'text/plain; charset=utf-8'}});
+    }
+    return Response.redirect('"""+SITE+"""'+(en||(u.pathname+u.search)),301);
+  }
   if(en) return Response.redirect((h==='localhost'?u.origin:'"""+SITE+"""')+en,301);
   if(u.pathname==='/api/e')return ev(req,env,'porchmath','porchmath.com',TOOLS);
   if(u.pathname==='/api/usage')return usage(req,env,'porchmath');
   return env.ASSETS.fetch(req)
 }};
-""")
+"""
+)
+open("dist/_worker.js","w").write(_worker)
 import subprocess
 import glob as _g,shutil as _sh
 _sh.copy("t.js","dist/t.js")

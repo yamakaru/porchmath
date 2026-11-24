@@ -1,0 +1,9 @@
+# Secrets and local logs — never commit
+.indexnow_key
+monitor_log.csv
+__pycache__/
+
+# dist/ stays tracked: Cloudflare Pages appears to serve the committed
+# dist/ from Git (no wrangler.toml, no GitHub Actions, no documented
+# build command; lastmod seeding uses `git log -- dist`). Confirm on
+# the Pages project before adding dist/ here.

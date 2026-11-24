@@ -45,4 +45,28 @@ async function usage(req,env,site){
  return Response.json({site,rows:r.results},{headers:{'cache-control':'no-store'}})}
 
 const TOOLS=new Set(["asphalt-calculator", "baseboard-calculator", "board-foot-calculator", "brick-calculator", "btu-calculator", "concrete-block-calculator", "concrete-calculator", "concrete-slab-cost-calculator", "cubic-feet-calculator", "cubic-yard-calculator", "de", "deck-board-calculator", "drywall-calculator", "es", "fence-calculator", "flooring-calculator", "fr", "gravel-calculator", "grout-calculator", "id", "insulation-calculator", "it", "ja", "mulch-calculator", "paint-calculator", "paver-calculator", "pool-volume-calculator", "pt", "rebar-calculator", "retaining-wall-calculator", "roof-pitch-calculator", "roofing-calculator", "sand-calculator", "sod-grass-seed-calculator", "square-footage-calculator", "stair-calculator", "stud-calculator", "tile-calculator", "topsoil-calculator", "vi", "voltage-drop-calculator", "wallpaper-calculator", "wire-size-calculator"]);
-export default{async fetch(req,env){const u=new URL(req.url),h=u.hostname,apex=new URL('https://porchmath.com').hostname;if(h!==apex&&h!=='localhost'&&(h.endsWith('.pages.dev')||h==='www.'+apex)){return Response.redirect('https://porchmath.com'+u.pathname+u.search,301)}if(u.pathname==='/api/e')return ev(req,env,'porchmath','porchmath.com',TOOLS);if(u.pathname==='/api/usage')return usage(req,env,'porchmath');return env.ASSETS.fetch(req)}};
+const INDEXNOW_PATH="/8ec75cf5be6140d1a2450286c210fb1c.txt";
+const INDEXNOW_KEY="8ec75cf5be6140d1a2450286c210fb1c";
+function stripEn(u){const p=u.pathname;if(p==='/en'||p==='/en/'||p.startsWith('/en/'))return (p.slice(3)||'/')+u.search}
+export default{async fetch(req,env){
+  const u=new URL(req.url),h=u.hostname,apex=new URL('https://porchmath.com').hostname,en=stripEn(u);
+  const off=h!==apex&&h!=='localhost'&&(h.endsWith('.pages.dev')||h==='www.'+apex);
+  if(off){
+    if(u.pathname===INDEXNOW_PATH){
+      try{
+        const asset=await env.ASSETS.fetch(req);
+        if(asset&&asset.status===200){
+          const headers=new Headers(asset.headers);
+          if(!(headers.get('content-type')||'').toLowerCase().startsWith('text/plain')) headers.set('content-type','text/plain; charset=utf-8');
+          return new Response(asset.body,{status:200,headers});
+        }
+      }catch(e){}
+      return new Response(INDEXNOW_KEY,{status:200,headers:{'content-type':'text/plain; charset=utf-8'}});
+    }
+    return Response.redirect('https://porchmath.com'+(en||(u.pathname+u.search)),301);
+  }
+  if(en) return Response.redirect((h==='localhost'?u.origin:'https://porchmath.com')+en,301);
+  if(u.pathname==='/api/e')return ev(req,env,'porchmath','porchmath.com',TOOLS);
+  if(u.pathname==='/api/usage')return usage(req,env,'porchmath');
+  return env.ASSETS.fetch(req)
+}};
