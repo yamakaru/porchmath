@@ -109,6 +109,10 @@ sp("contact","Contact","Contact PorchMath.","<p>Found a bug, a wrong number, or 
 open("dist/robots.txt","w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 open("dist/sitemap.xml","w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+"".join(f"<url><loc>{SITE}/{p}</loc></url>" for p in ["","about/","privacy/","contact/"]+[k+"/" for k in tools])+"</urlset>")
 open(f"dist/{INDEXNOW_KEY}.txt","w").write(INDEXNOW_KEY)
+# Remove stale IndexNow key files left by a previous rotation (build does not wipe dist/).
+for _fn in os.listdir("dist"):
+    if _re.fullmatch(r"[0-9a-fA-F]{32}\.txt", _fn) and _fn != INDEXNOW_KEY+".txt":
+        os.remove(os.path.join("dist", _fn))
 
 open("dist/favicon.svg","w").write(LOGO.replace('width="32" height="32" ','xmlns="http://www.w3.org/2000/svg" ').replace(' aria-hidden="true"',''))
 import shutil as _fc; _fc.copyfile("favicon.ico","dist/favicon.ico")
