@@ -2,7 +2,7 @@
 S1 dist/404.html (noindex, no canonical/hreflang/JSON-LD) · S3 <lastmod> in sitemaps via lastmod.json
 S4 BreadcrumbList (tool pages) + Organization (home, about, how-we-test, tools) JSON-LD · S5 dist/llms.txt
 No new strings go through i18n; nothing here calls a translation API."""
-import os,re,json,glob,hashlib,html,subprocess,datetime
+import os,re,json,glob,hashlib,html,datetime
 from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 exec(open("config.py").read())
@@ -113,26 +113,18 @@ def content_hash(h):
     t=s.title.get_text() if s.title else ""
     md=s.find("meta",attrs={"name":"description"});d=md["content"] if md else ""
     return hashlib.sha256((t+"\n"+d+"\n"+body).encode()).hexdigest()
-def git_dates():
-    """latest commit date (%cs) per dist/<..>/index.html, one git call"""
-    try:out=subprocess.run(["git","log","--format=@%cs","--name-only","--","dist"],capture_output=True,text=True,check=True).stdout
-    except Exception:return {}
-    res={};cur=None
-    for line in out.splitlines():
-        if line.startswith("@"):cur=line[1:]
-        elif line.strip() and line not in res:res[line]=cur
-    return res
 def lastmod(urls):
+    # lastmod.json is the seed of record (dates + content hashes). Do not
+    # consult `git log -- dist` — dist/ is untracked (Direct Upload deploy).
+    # Unchanged hashes keep their stored date; changed URLs and brand-new
+    # URLs get TODAY. URLs dropped from the sitemap stay in the file (reversible C2).
     path="lastmod.json";db=json.load(open(path)) if os.path.exists(path) else {}
-    gd=None;new=dict(db);changed=0  # keep lastmod for URLs dropped from the sitemap (reversible C2)
+    new=dict(db);changed=0
     for u in urls:
         key=u[len(SITE):] or "/";hs=content_hash(rd(file_of(u)))
         if key in db and db[key][0]==hs:new[key]=db[key];continue
         if key in db:day=TODAY;changed+=1
-        else:
-            if gd is None:gd=git_dates()
-            day=gd.get(file_of(u),TODAY) if not db else TODAY
-            day=min(day,TODAY)
+        else:day=TODAY
         new[key]=[hs,day]
     json.dump(new,open(path,"w"),indent=0,sort_keys=True);open(path,"a").write("\n")
     for f in sitemap_files():
