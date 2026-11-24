@@ -7,6 +7,7 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 exec(open("config.py").read())
 SITE=os.environ.get("BASE_URL",BASE_URL).rstrip("/")
+import seo_policy as POL
 D="dist";LANGS=["es","pt","fr","de","it","id","vi","ja"]
 TODAY=datetime.datetime.now(ZoneInfo("Asia/Saigon")).date().isoformat()
 def rd(p):return open(p,encoding="utf-8").read()
@@ -42,25 +43,42 @@ def make_404():
     assert "canonical" not in h and "hreflang=\"" not in h and "ld+json" not in h and "noindex" in h
     wr(f"{D}/404.html",h)
 # ---------------- sitemap URLs
-def sitemap_files():return [f"{D}/sitemap-{l}.xml" for l in ["en"]+LANGS]
+def sitemap_files():return [f"{D}/sitemap-{l}.xml" for l in POL.INDEXED_LANGS if os.path.exists(f"{D}/sitemap-{l}.xml")]
 def sitemap_urls():
     out=[]
     for f in sitemap_files():out+=re.findall(r"<url><loc>([^<]+)</loc>",rd(f))
     return out
 # ---------------- S4: JSON-LD
+def all_page_urls():
+    """Every live index.html under dist/, including noindex languages (not 404)."""
+    out=[]
+    for f in glob.glob(f"{D}/**/index.html",recursive=True):
+        rel=f[len(D):].replace("\\","/")
+        if rel.endswith("/index.html"):
+            path=rel[:-len("index.html")]
+        else:
+            path="/"
+        out.append(SITE+path)
+    return out
 def schema(urls):
     crumbs=orgs=0
-    for u in urls:
-        f=file_of(u);h=rd(f);s=BeautifulSoup(h,"html.parser")
+    pages=list(dict.fromkeys(list(urls)+all_page_urls()))
+    for u in pages:
+        f=file_of(u)
+        if not os.path.exists(f):continue
+        h=rd(f);s=BeautifulSoup(h,"html.parser")
         nav=s.find("nav",class_="crumb")
         if nav:
-            a=nav.find("a");can=s.find("link",rel="canonical")["href"];h1=s.find("h1").get_text(" ",strip=True)
-            home=a["href"];home=SITE+home if home.startswith("/") else home
-            h=add_ld(h,{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-                {"@type":"ListItem","position":1,"name":a.get_text(" ",strip=True),"item":home},
-                {"@type":"ListItem","position":2,"name":h1,"item":can}]});crumbs+=1
-        if f==f"{D}/index.html" or re.fullmatch(rf"{D}/[a-z]{{2}}/index.html",f):
-            h=add_ld(h,{"@context":"https://schema.org","@type":"Organization","@id":SITE+"/#org","name":SITE_NAME,"url":SITE+"/"});orgs+=1
+            a=nav.find("a");can=s.find("link",rel="canonical")
+            if a and can and s.find("h1"):
+                canu=can["href"];h1=s.find("h1").get_text(" ",strip=True)
+                home=a["href"];home=SITE+home if home.startswith("/") else home
+                h=add_ld(h,{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+                    {"@type":"ListItem","position":1,"name":a.get_text(" ",strip=True),"item":home},
+                    {"@type":"ListItem","position":2,"name":h1,"item":canu}]});crumbs+=1
+        if f==f"{D}/index.html" or re.fullmatch(D + r"/[a-z]{2}/index.html", f):
+            h=re.sub(r'<script type="application/ld\+json">\s*\{[^<]*"@type":\s*"Organization"[^<]*\}</script>','',h)
+            h=add_ld(h,POL.organization_ld());orgs+=1
         wr(f,h)
     return crumbs,orgs
 # ---------------- S3: lastmod
@@ -86,7 +104,7 @@ def git_dates():
     return res
 def lastmod(urls):
     path="lastmod.json";db=json.load(open(path)) if os.path.exists(path) else {}
-    gd=None;new={};changed=0
+    gd=None;new=dict(db);changed=0  # keep lastmod for URLs dropped from the sitemap (reversible C2)
     for u in urls:
         key=u[len(SITE):] or "/";hs=content_hash(rd(file_of(u)))
         if key in db and db[key][0]==hs:new[key]=db[key];continue
@@ -114,7 +132,7 @@ def llms(urls):
     for u in tools:
         h1,d=meta(file_of(u));L.append(f"- [{h1}]({u}): {d}")
     L+=["","## About","",f"- [About]({SITE}/about/): who we are and how we check the math",f"- [Privacy Policy]({SITE}/privacy/)",f"- [Contact]({SITE}/contact/)","",
-        "Other languages: "+" ".join(f"[/{l}/]({SITE}/{l}/)" for l in LANGS),""]
+        "Other languages: "+" ".join(f"[/{l}/]({SITE}/{l}/)" for l in POL.INDEXED_LANGS if l!="en"),""]
     wr(f"{D}/llms.txt","\n".join(L));return len(tools)
 if __name__=="__main__":
     make_404();urls=sitemap_urls()
