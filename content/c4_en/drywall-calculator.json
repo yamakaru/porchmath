@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the drywall calculator</h2><ol><li><b>Room perimeter:</b> add the length of every wall you will board. A 12 × 14 ft room has a 52 ft perimeter (12 + 14 + 12 + 14).</li><li><b>Wall height:</b> floor to ceiling.</li><li><b>Ceiling area:</b> length × width of the ceiling, or 0 if you are only doing walls.</li><li><b>Waste:</b> 10% suits a plain rectangular room. Raise it for soffits, angled walls or many corners.</li></ol><p>The 4×8 and 4×12 counts are alternatives, not a mix.</p><h2>How the estimate is calculated</h2><p>Board area = (perimeter × wall height + ceiling area) × (1 + waste ÷ 100). Sheets = board area ÷ 32 sq ft for 4×8 panels or ÷ 48 sq ft for 4×12 panels, rounded up. Joint compound = board area × 0.01 gallon, which is 10 gallons per 1,000 sq ft; pails = gallons ÷ 4.5, rounded up. Screws are estimated at about one per square foot of board.</p><p><b>Example:</b> a 12 × 12 ft room with 8 ft walls and the ceiling boarded: 48 × 8 = 384 sq ft of wall plus 144 sq ft of ceiling = 528 sq ft. Adding 10% gives 580.8, shown as 581 sq ft, which is 19 sheets of 4×8 or 13 sheets of 4×12, 5.8 gallons of compound (2 pails of 4.5 gal) and about 581 screws.</p><h2>Why doors and windows are not subtracted</h2><p>Hangers usually run full sheets across an opening and cut it out afterwards. The cut-out is rarely a useful shape, so a standard door or window ends up as waste anyway. Only subtract very large openings, such as a sliding patio door or a wall of windows.</p><h2>Picking sheet size and type</h2><ul><li><b>4×12 sheets</b> cover 50% more per sheet and leave fewer butt joints, which are the hardest seams to hide. They are heavy, so plan for a helper.</li><li><b>1/2 in board</b> is the usual choice for interior walls. <b>5/8 in Type X</b> is fire-rated; the International Residential Code requires it on a garage ceiling with living space above (Table R302.6), and the walls between an attached garage and the house need at least 1/2 in board on the garage side.</li><li><b>Ceilings:</b> check the panel's span rating against your joist spacing; heavier or sag-resistant ceiling board exists for wider spacing.</li><li><b>Bathrooms:</b> use moisture- and mold-resistant panels on walls, and cement board behind tile in showers.</li></ul><h2>Finishing materials</h2><p>The compound figure follows USG's published coverage for Sheetrock All Purpose ready-mixed joint compound: about 10 gallons per 1,000 sq ft of board. That covers a three-coat finish over joints, fasteners and corner bead, which matches the Level 4 finish in the Gypsum Association's GA-214 levels. A Level 5 skim coat over the whole surface needs extra compound that is not included. USG also lists about 370 ft of paper tape per 1,000 sq ft. The screw count is a planning figure; fastener spacing follows the board maker and the code.</p><h2>Sources</h2><ul><li><a href='https://codes.iccsafe.org/content/IRC2021P2/chapter-3-building-planning'>International Residential Code 2021, Chapter 3 (R302.6 dwelling–garage separation)</a></li><li><a href='https://codes.iccsafe.org/content/IRC2021P2/chapter-7-wall-covering'>International Residential Code 2021, Chapter 7 (gypsum board installation)</a></li><li>USG submittal sheet J1969, Sheetrock Brand All Purpose Joint Compound (coverage about 10 gal per 1,000 sq ft)</li></ul>",
+ "faq": [
+  [
+   "How many sheets of drywall do I need for a 12 × 12 room?",
+   "With 8 ft walls and the ceiling included, 19 sheets of 4×8 or 13 sheets of 4×12, with 10% waste. For the walls only it is 422 sq ft with waste, or 14 sheets of 4×8. Doors and windows are not subtracted."
+  ],
+  [
+   "Should I buy 4×8 or 4×12 sheets?",
+   "4×12 sheets mean fewer seams and less taping on long walls and ceilings. 4×8 sheets are lighter and easier to carry up stairs."
+  ],
+  [
+   "How much joint compound does one sheet need?",
+   "At USG's figure of about 10 gallons per 1,000 sq ft, a 4×8 sheet (32 sq ft) needs about 0.32 gallon for a three-coat finish, so one 4.5 gallon pail finishes about 14 sheets. A full skim coat needs more."
+  ],
+  [
+   "Do I need 5/8 in drywall?",
+   "Use 5/8 in Type X where a fire rating is required, such as a garage ceiling with rooms above. On ceilings with wide joist spacing, use a board rated for that span. Elsewhere 1/2 in is standard; your building department has the final say."
+  ],
+  [
+   "Does the estimate include tape and corner bead?",
+   "No. Plan on about 370 ft of paper tape per 1,000 sq ft of board, following USG's figure. Corner bead is bought by the piece, so measure every outside corner in linear feet."
+  ]
+ ],
+ "mex": "<b>Example:</b> a room with a 14.6 m perimeter, 2.4 m walls and a 13.4 m² ceiling: 14.6 × 2.4 = 35.04 m² of wall plus 13.4 m² of ceiling = 48.44 m². Adding 10% gives 53.3 m², shown as 53 m², which is 18 sheets of 1.22 × 2.44 m or 12 sheets of 1.22 × 3.66 m, 21.6 L of joint compound (2 pails of 17 L) and about 574 screws."
+}

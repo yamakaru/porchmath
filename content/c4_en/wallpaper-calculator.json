@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the wallpaper calculator</h2><ol><li><b>Total width of walls to paper:</b> add up the width of every wall you will cover.</li><li><b>Wall height:</b> measure in two or three places and use the tallest. The calculator does not add trimming, so add about 4 in (10 cm) for the cuts at the ceiling and baseboard.</li><li><b>Roll width and length:</b> copy them from the label. US double rolls are often 20.5 in × 33 ft, the default here; European rolls are usually about 53 cm × 10 m.</li><li><b>Pattern repeat:</b> the vertical distance before the design starts again, printed on the label or product page. Enter 0 for plain or random-match papers.</li></ol><h2>The strip method, step by step</h2><p>Wallpaper goes up in full-height strips, also called drops, and one strip cannot be pieced together from two rolls. So the calculator counts strips:</p><ul><li>Strips needed = total wall width ÷ roll width, rounded up.</li><li>Strip length = wall height + pattern repeat.</li><li>Strips per roll = roll length ÷ strip length, rounded <i>down</i>.</li><li>Rolls = strips needed ÷ strips per roll, rounded up.</li></ul><p><b>Example:</b> 48 ft of wall, 8 ft high, 20.5 in × 33 ft rolls with a 21 in repeat: 576 in ÷ 20.5 = 28.1, so 29 strips. Each strip is 96 + 21 = 117 in, and a 396 in roll gives 3.4, so 3 strips. 29 ÷ 3 = 9.7, so 10 rolls. The same walls in a plain paper get 4 strips per roll and need only 8 rolls.</p><h2>Straight match or half-drop?</h2><p>Adding one full repeat to every strip is a deliberately safe allowance, and with a straight match it is normally enough. With a half-drop match, every second strip starts half a repeat lower. For large half-drop repeats, ask the retailer or installer to check the count before ordering.</p><h2>Before you order</h2><ul><li>Buy every roll from the same batch or lot number. Colour can shift between print runs.</li><li>Add one spare roll for trimming errors and future repairs, as manufacturers such as Farrow &amp; Ball recommend.</li><li>Doors and windows are not subtracted. The short pieces above doors and below windows usually come from offcuts. Subtract only wide, full-height openings such as patio doors.</li><li>US papers are often priced per single roll but sold as double rolls. Enter the length of the roll you will actually receive.</li><li>If a strip is longer than the roll, the result reads “Roll too short”. Stairwells need longer rolls.</li></ul><h2>Sources</h2><ul><li><a href='https://www.farrow-ball.com/how-to-guide/wallpaper/calculating-wallpaper-quantities'>Farrow &amp; Ball: Calculating wallpaper quantities</a></li></ul>",
+ "faq": [
+  [
+   "How many rolls of wallpaper do I need for a 12 × 12 room?",
+   "A 12 × 12 ft room has 48 ft of wall. With 8 ft walls and standard 20.5 in × 33 ft double rolls, that is 8 rolls of a plain paper or 10 rolls with a 21 in pattern repeat, before you add a spare roll. Doors and windows are not subtracted."
+  ],
+  [
+   "Where do I find the pattern repeat?",
+   "It is printed on the roll label and on the product page, usually with a symbol showing the match type: random, straight or half-drop. Enter the repeat length in inches, or in centimetres in metric mode. Plain papers have no repeat: enter 0."
+  ],
+  [
+   "Why not just divide the wall area by the roll area?",
+   "Because offcuts cannot be joined into a full-height strip. A 20.5 in × 33 ft roll holds about 56 sq ft, but with 8 ft walls and a 21 in repeat only three 117 in strips fit, and the last 45 in (about 11% of the roll) becomes an offcut. Square-foot math counts it as usable paper."
+  ],
+  [
+   "Do I need extra length for trimming?",
+   "Yes. Add about 4 in to the wall height for the cuts at the top and bottom. In the 48 ft example, 8.33 ft still gives 10 rolls, but where a strip barely fits, trim can add rolls."
+  ],
+  [
+   "Can I use it for a single accent wall?",
+   "Yes. Enter only that wall's width. For a 10 ft accent wall, that is 120 in ÷ 20.5 = 5.9, so 6 strips. Buy a spare: matching the batch later is hard."
+  ]
+ ],
+ "mex": "<b>Example:</b> 14.6 m of wall, 2.5 m high, 53 cm × 10.05 m rolls with a 64 cm repeat: 1,460 ÷ 53 = 27.5, so 28 strips. Each strip is 250 + 64 = 314 cm, and a 1,005 cm roll gives 3.2, so 3 strips. 28 ÷ 3 = 9.3, so 10 rolls. In a plain paper, 4 strips per roll would cover the same walls with 7 rolls."
+}

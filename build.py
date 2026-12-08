@@ -33,6 +33,14 @@ for _k,_v in T4.items():
 exec(open("tools5.py").read());tools.update(T5)
 for _k,_v in T5.items():
     if _k not in CATS[_v["cat"]]: CATS[_v["cat"]].append(_k)
+# C4: rewritten English guide + FAQ + metric example per tool (content/c4_en/<slug>.json). Only the EN pages change;
+# localized pages keep their pre-C4 body from legacy_en/ (see i18n.py) until the new text is translated.
+import json as _c4j,glob as _c4g
+from metric_src import MEX as _c4mex
+for _f in sorted(_c4g.glob("content/c4_en/*.json")):
+    _s=os.path.basename(_f)[:-5];_c=_c4j.load(open(_f,encoding="utf-8"))
+    assert _s in tools and _c["g"].strip() and _c["faq"] and _c["mex"].strip(),_s
+    tools[_s]["g"]=_c["g"];tools[_s]["faq"]=[tuple(x) for x in _c["faq"]];_c4mex[_s]=_c["mex"]
 exec(open("render.py").read())
 import subprocess as _sp;_sp.run(["python3","metricize.py"],check=True)
 

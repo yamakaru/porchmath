@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the topsoil calculator</h2><ol><li><b>Area:</b> square feet to cover. For a lawn, measure the rectangles and subtract large beds or patios.</li><li><b>Depth:</b> how many inches of new soil you will add, not the total depth you want.</li><li><b>Density:</b> tons per cubic yard. The default, 1.1, is a planning figure for screened topsoil; ask your supplier for theirs.</li><li><b>Bag size:</b> cubic feet per bag, printed on the bag. 0.75 cu ft is a common store size.</li></ol><h2>The formula</h2><p>Cubic feet = area × depth (in) ÷ 12. Cubic yards = cubic feet ÷ 27. Tons = cubic yards × density. Bags = cubic feet ÷ bag size, rounded up.</p><p><b>Example:</b> 500 sq ft at 4 in deep: 500 × 4 ÷ 12 = 166.7 cu ft, or 6.17 cu yd. At 1.1 tons per yard that is about 6.79 tons, or 223 bags of 0.75 cu ft.</p><h2>How deep for a new lawn?</h2><p>Extension services agree on a minimum. Iowa State University Extension says a new lawn needs at least 4–6 inches of quality soil, mixed into the top 6 inches before seeding. New Mexico State University calls 4 inches the absolute minimum and recommends 6 inches or more for deep roots. So dig a test hole first: if you already have 2 inches of decent soil and want 6, you only need to bring in 4.</p><p>Vegetable beds and raised beds are usually filled deeper, often with a topsoil and compost blend, so check the rooting depth of what you plan to grow. Top-dressing an existing lawn uses only a thin layer that must not bury the grass.</p><h2>Bags or bulk?</h2><p>A cubic yard is 27 cu ft, which is 36 bags of 0.75 cu ft. The 223 bags in the example would be a heavy weekend. Bulk delivery of a few yards is usually cheaper and quicker, but suppliers often have a minimum order and a delivery fee, and the truck needs a place to tip the load. Bags make sense for small beds or places a truck cannot reach.</p><h2>Settling, moisture and quality</h2><ul><li>Loose soil settles after spreading and watering. Iowa State advises finishing the rough grade well before seeding so it can settle, so order a little extra for deep fills.</li><li>Wet soil weighs much more per yard than dry soil, so tonnage quotes after rain can run high.</li><li>Ask for screened, weed-free topsoil. Clemson University's extension service recommends a soil test 2–3 months before planting, so there is time to correct pH and nutrients.</li></ul><h2>Sources</h2><ul><li><a href='https://yardandgarden.extension.iastate.edu/how-to/seeding-new-lawn'>Iowa State University Extension: Seeding a new lawn</a></li><li><a href='https://pubs.nmsu.edu/_h/H509.pdf'>New Mexico State University, Guide H-509: Turfgrass establishment</a></li><li><a href='https://hgic.clemson.edu/factsheet/lawn-establishment/'>Clemson Cooperative Extension: Lawn establishment</a></li></ul>",
+ "faq": [
+  [
+   "How much topsoil do I need for 1,000 sq ft at 4 inches?",
+   "1,000 × 4 ÷ 12 = 333.3 cu ft, which is 12.35 cubic yards. At 1.1 tons per yard, that is about 13.6 tons, or 445 bags of 0.75 cu ft."
+  ],
+  [
+   "How many bags of topsoil are in a cubic yard?",
+   "A cubic yard is 27 cu ft, so 36 bags of 0.75 cu ft or 27 bags of 1 cu ft."
+  ],
+  [
+   "How deep should topsoil be for a new lawn?",
+   "University extension services recommend at least 4–6 inches of good soil. Subtract what you already have and enter the difference as the depth."
+  ],
+  [
+   "How much does a cubic yard of topsoil weigh?",
+   "The default is 1.1 tons, but moisture, organic matter and clay content all change it. Wet soil can weigh much more, so use your supplier's figure when you order by the ton."
+  ],
+  [
+   "Do I need extra for settling?",
+   "For layers deeper than a few inches, yes. Spread the soil, water it, and let it settle before the final grade, then top up the low spots."
+  ]
+ ],
+ "mex": "<b>Example:</b> 46 m² at 10 cm deep: 46 × 0.10 = 4.60 m³. At 1.3 t/m³ that is about 5.98 t, or 115 bags of 40 L, so a bulk delivery makes far more sense."
+}

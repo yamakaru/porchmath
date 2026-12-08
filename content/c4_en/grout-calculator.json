@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the grout calculator</h2><ol><li><b>Tiled area:</b> the floor or wall area you will grout, in square feet.</li><li><b>Tile length and width:</b> the actual size from the box. A tile sold as 12 × 24 can measure slightly less.</li><li><b>Joint width:</b> the spacer size you will use.</li><li><b>Joint depth:</b> usually the tile thickness, because joints should be grouted full depth.</li></ol><h2>The grout formula</h2><p>Every tile is framed by joints. One square foot of tiling contains 144 × (L + W) ÷ (L × W) inches of joint, counting each joint once. Multiply by joint width and depth to get cubic inches of grout per square foot, then by the area. The weight uses 0.058 lb per cubic inch (about 1.6 g/cm³), a typical figure for cement grout.</p><p><b>Example:</b> 100 sq ft of 12 × 12 in tile with 1/8 in joints, 3/8 in deep: 14,400 × 24 ÷ 144 × 0.125 × 0.375 = 112.5 cu in, shown as 113 cu in, which is about 6.5 lb of grout.</p><h2>Why small tiles need far more grout</h2><p>Joint length per square foot grows quickly as tiles shrink. The same 100 sq ft laid in 2 × 2 in mosaic with 1/8 in joints only 1/4 in deep needs 450 cu in, about 26.1 lb. That is four times the grout of the 12 × 12 floor, even though the joints are shallower. Long, narrow tiles fall in between, because the short sides add the most joint length.</p><h2>How wide should the joints be?</h2><p>The tile installation standard ANSI A108.02 (section 4.3.8) sets the minimum: the joint must be at least three times the actual size variation of the tiles supplied, and never less than 1/16 in. Tiles that vary by 1/16 in therefore need at least a 3/16 in joint. Large tiles laid in a running-bond (brick) pattern have their own, wider minimums in the same standard. So measure a few tiles from different boxes before you choose spacers: a joint that is too tight for the tile can leave uneven lines.</p><h2>Choosing the grout</h2><ul><li><b>Sanded cement grout</b> is the usual choice for wider joints. <b>Unsanded</b> grout is meant for narrow joints and for surfaces sand could scratch, such as polished marble. Each bag states the joint widths it is made for, so check it.</li><li><b>Epoxy and ready-mixed grouts</b> resist stains better but have a different density, so use the maker's coverage chart rather than the pound figure here.</li><li>The result is the joint volume only. Mixing losses, cleanup and handmade or tumbled tiles with uneven edges use more, so round up to whole bags.</li></ul><h2>Sources</h2><ul><li><a href='https://www.ceramictilefoundation.org/blog/ansi-standards-tile-installers-best-friend'>Ceramic Tile Foundation: ANSI A108.02 grout joint size (section 4.3.8)</a></li></ul>",
+ "faq": [
+  [
+   "How much grout do I need for 100 sq ft?",
+   "It depends mostly on tile size. For 12 × 12 in tile with 1/8 in joints, 3/8 in deep, about 6.5 lb. For 2 × 2 in mosaic with 1/8 in joints, 1/4 in deep, about 26 lb. Enter your own tile and joint sizes for a real figure."
+  ],
+  [
+   "Is the joint depth the same as the tile thickness?",
+   "For a full-depth joint, yes. If thinset has squeezed up between the tiles, scrape it out before it cures; otherwise the grout can only fill the shallower gap that is left."
+  ],
+  [
+   "What is the minimum grout joint width?",
+   "ANSI A108.02 says at least three times the actual size variation of your tiles, and never less than 1/16 in. Very tight joints only work with tiles that are very uniform in size."
+  ],
+  [
+   "Should I use sanded or unsanded grout for 1/8 in joints?",
+   "1/8 in is near the boundary, so follow the joint range printed on the bag you are buying. Use unsanded grout on polished stone or glass that sand could scratch."
+  ],
+  [
+   "Does it work for a wall or backsplash?",
+   "Yes. Enter the wall area. A 30 sq ft backsplash in 3 × 6 in subway tile with 1/16 in joints, 5/16 in deep, needs about 42 cu in, or 2.4 lb, so one small bag is plenty."
+  ]
+ ],
+ "mex": "<b>Example:</b> 10 m² of 30 × 30 cm tile with 3 mm joints, 10 mm deep: each m² holds 0.6 ÷ 0.09 = 6.67 m of joint, so 10 × 6.67 × 0.003 × 0.01 ≈ 0.002 m³. The calculator shows 1,999 cm³, about 3.2 kg of grout."
+}

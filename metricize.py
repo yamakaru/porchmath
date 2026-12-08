@@ -82,6 +82,10 @@ def locd(t,lang):
 SEP={'fr':'\u202f'}
 def entho(path,lang):
     ep=path.replace(f'dist/{lang}/','dist/',1)
+    # C4: a page with a legacy_en/ snapshot is localized from the pre-C4 text, so read its English thousands groups from there too
+    import os
+    _lp='legacy_en/'+ep.split('/')[1]+'.html' if ep.count('/')==2 and ep.endswith('/index.html') else ''
+    if lang and _lp and os.path.exists(_lp):ep=_lp
     try:t=open(ep,encoding='utf-8').read()
     except OSError:return set()
     return set(re.findall(r'(?<![\d.,])[1-9]\d{0,2}(?:,\d{3})+(?![\d]|[.,]\d)',t))

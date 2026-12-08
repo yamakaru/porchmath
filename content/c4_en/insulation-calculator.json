@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the insulation calculator</h2><ol><li><b>Area to insulate:</b> for an attic, add up length × width of each section; for walls or floors, use the area of the cavities you will fill.</li><li><b>Target R-value:</b> the R-value you want to add. The ENERGY STAR levels below are a good starting point.</li><li><b>R-value per inch of material:</b> take it from the product label or fact sheet. The default, 3.2, is a common figure for blown cellulose.</li><li><b>Coverage per bag at target R:</b> read it from the bag's coverage chart in the row for your target R-value.</li></ol><h2>The formula behind the result</h2><p>Required thickness = target R-value ÷ R-value per inch. Bags = area ÷ coverage per bag at that R-value, rounded up. The two are independent: the bag count comes from the label's coverage figure, which already reflects the installed density.</p><p><b>Example:</b> a 1,000 sq ft attic, target R-38, blown cellulose at R-3.2 per inch and a bag chart listing 40 sq ft per bag at R-38: 38 ÷ 3.2 = 11.875, shown as 11.9 in of depth, and 1,000 ÷ 40 = 25 bags.</p><h2>Which R-value should you aim for?</h2><p>ENERGY STAR publishes cost-effective insulation levels for retrofitting existing wood-framed homes, based on the 2021 International Energy Conservation Code. For an uninsulated attic it recommends R-30 in climate zone 1, R-49 in zones 2 and 3, and R-60 in zones 4 to 8. If the attic already has 3–4 inches of insulation, the recommended addition drops to R-25, R-38 and R-49 for the same zones. Floors over unheated space range from R-13 in the warmest zones to R-38 in zones 7 and 8.</p><p>When you top up old insulation, enter only the R-value you are adding. The depth and bag count then cover just the new layer.</p><h2>Reading the bag chart</h2><p>In the US, the FTC's R-value Rule (16 CFR Part 460) requires every package of loose-fill insulation to carry a chart. For R-13, 19, 22, 30, 38 and 49 it lists the minimum settled thickness, the initial installed thickness, the maximum net coverage area, the number of bags per 1,000 sq ft and the minimum weight per square foot. That chart beats any rule of thumb:</p><ul><li>Enter the <b>maximum net coverage</b> for your R-value as the coverage per bag.</li><li>Blown insulation settles over time. Blow it to the <b>initial installed thickness</b> so that it settles to the minimum settled thickness. If the calculator's depth differs from the chart for your product, follow the chart.</li><li>Batts and boards are labelled with R-value, size and square feet per package. Enter the square feet per package and the result is the number of packages.</li></ul><h2>Common mistakes and when to stop</h2><ul><li>Blocking soffit vents: keep vent baffles in place.</li><li>Skipping air sealing: seal gaps around wiring, plumbing and light fixtures first, or warm air bypasses the insulation.</li><li>Burying recessed lights or packing insulation against a chimney: keep the clearances the manufacturer and code require.</li><li>Disturbing old vermiculite: the EPA advises assuming it may contain asbestos and leaving it alone; have a professional assess it first.</li></ul><h2>Sources</h2><ul><li><a href='https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values'>ENERGY STAR: Recommended home insulation R-values</a></li><li><a href='https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-460/section-460.12'>16 CFR 460.12: labels required on home insulation (FTC R-value Rule)</a></li><li><a href='https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation'>EPA: Asbestos-contaminated vermiculite insulation</a></li></ul>",
+ "faq": [
+  [
+   "How many bags of blown-in insulation do I need for 1,000 sq ft?",
+   "Divide 1,000 by the coverage your bag lists for your target R-value. At 40 sq ft per bag for R-38, that is 25 bags. US labels also print bags per 1,000 sq ft, so you can cross-check."
+  ],
+  [
+   "How thick is R-38 or R-49 insulation?",
+   "It depends on the material. At R-3.2 per inch, R-38 needs 11.9 in and R-49 needs 15.3 in. For loose fill, follow the minimum settled thickness on the bag chart."
+  ],
+  [
+   "Should I enter the total R-value or only what I am adding?",
+   "Only what you are adding, if the old insulation stays. Estimate the existing R-value by multiplying its depth by the R per inch of that material, subtract it from your target, and enter the difference."
+  ],
+  [
+   "Does squeezing batts into a shallow cavity lower the R-value?",
+   "Yes. Compressed insulation performs below its rated R-value. The FTC rule requires fact sheets for R-19 batts to disclose the lower R-value when they are installed in a wall cavity shallower than the batt. Buy batts made for your cavity depth."
+  ],
+  [
+   "Can I use the calculator in metric units?",
+   "Yes. Area and coverage switch to m² and depth to cm. R-values stay in US units, as printed on US labels; to convert RSI to US R, divide by 0.1761 (RSI 5 ≈ R-28.4)."
+  ]
+ ],
+ "mex": "<b>Example:</b> a 93 m² attic, target R-38 (US units, about RSI 6.7), cellulose at R-3.2 per inch and a bag chart listing 3.7 m² per bag at R-38: 38 ÷ 3.2 = 11.875 in, shown as 30.2 cm of depth, and 93 ÷ 3.7 = 25.1, rounded up to 26 bags."
+}

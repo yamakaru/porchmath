@@ -17,3 +17,10 @@ When ready to rotate:
 4. Ping IndexNow with the new key so search engines pick up the change
 
 Do not commit `.indexnow_key`, `.indexnow_key.next`, or `dist/`.
+
+## C4 English rewrite and `legacy_en/` (pre-translation)
+
+- `content/c4_en/<slug>.json` holds the rewritten English guide and FAQ for 14 tool pages (PorchMath 8, FileMoss 6). `build.py` loads them over the tool definitions.
+- Only the English page uses the new text. Every other language keeps its previous body: `i18n.py` localizes those pages from `legacy_en/<slug>.html` (a snapshot of the pre-C4 English page) so cached translations are still used and nothing needs `--translate`.
+- When the new text has been translated, delete the matching `legacy_en/<slug>.html`. Run `python3 i18n.py ... --estimate` first and get approval for credits.
+- `metricize.py` reads the English "thousands" numbers of a page with a legacy snapshot from `legacy_en/`, so the localized text stays identical.

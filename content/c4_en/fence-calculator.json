@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the fence calculator</h2><ol><li><b>Fence length:</b> the total length of one straight run, measured along the line where the posts will stand.</li><li><b>Post spacing:</b> centre to centre. 8 ft is a common choice because it matches 8 ft rails with no cutting.</li><li><b>Rails per section:</b> fences up to about 4 ft high usually have 2 rails; 6 ft privacy fences commonly get 3 to keep the boards from warping.</li><li><b>Picket width:</b> the actual width. A board sold as 1×6 is about 5.5 in wide.</li><li><b>Gap between pickets:</b> 0 for a privacy fence, or the spacing you want for a picket fence.</li></ol><h2>How the counts are worked out</h2><p>Sections = fence length ÷ post spacing, rounded up. Posts = sections + 1. Rails = sections × rails per section. Pickets = fence length in inches ÷ (picket width + gap), rounded up. Concrete = 2 bags of 50 lb per post.</p><p><b>Example:</b> 100 ft with posts every 8 ft, 3 rails and 5.5 in pickets with no gap: 100 ÷ 8 = 12.5, so 13 sections and 14 posts; 13 × 3 = 39 rails; 1,200 ÷ 5.5 = 218.2, so 219 pickets; 14 × 2 = 28 bags of concrete. With a 1.5 in gap, the same pickets drop to 1,200 ÷ 7 = 171.4, so 172.</p><h2>Corners, gates and separate runs</h2><p>The post formula assumes one straight run. For an L- or U-shaped fence, run the calculator once per side, add the results, then subtract one post for each corner the sides share. For a gate, subtract the gate width from the length before counting pickets and rails, and remember that the opening still needs a post on each side. Gate posts carry more load, so many builders use a heavier post there and set it deeper.</p><h2>Setting the posts</h2><p>The bag count follows Quikrete's data sheet for its Fast-Setting Concrete: two 50 lb bags set a 4 in post in a 10 in diameter hole 2 ft deep. The same sheet says the hole should be about 3 times the post diameter and as deep as half the post's height above ground, so a 6 ft fence calls for a 3 ft hole. Deeper or wider holes need more concrete. Work out the hole volume, subtract the post, and divide by about 0.375 cu ft per 50 lb bag. A 4×4 post (3.5 × 3.5 in actual) in a 10 in hole 3 ft deep leaves about 1.4 cu ft to fill, which is roughly 4 bags. In cold climates, set the bottom of the hole below the frost depth your building department specifies.</p><h2>Before you dig</h2><ul><li>Call 811 or use your state's 811 website before you dig, so buried utility lines are marked. The service is free; the notice time varies by state.</li><li>Confirm where the property line is, and check setback rules with your city or county.</li><li>Check height limits and material rules with your local code and HOA before buying anything.</li></ul><h2>Sources</h2><ul><li><a href='https://www.quikrete.com/pdfs/spec_data-fastsettingconcretemix.pdf'>Quikrete Fast-Setting Concrete Mix data sheet (yield and post setting)</a></li><li><a href='https://call811.com/'>Common Ground Alliance: Call 811 before you dig</a></li></ul>",
+ "faq": [
+  [
+   "How many posts do I need for a 100 ft fence?",
+   "At 8 ft spacing, 14 posts: 13 sections plus one end post. At 6 ft spacing, 18 posts. Add a post for every separate run and plan gate posts separately."
+  ],
+  [
+   "How many pickets are in an 8 ft section?",
+   "96 in ÷ 5.5 in = 17.5, so 18 pickets for a privacy fence with no gaps. With a 1.5 in gap, 96 ÷ 7 = 13.7, so 14 pickets. Buy a few extra for splits and knots."
+  ],
+  [
+   "How many bags of concrete does each fence post need?",
+   "Quikrete's data sheet says two 50 lb bags of Fast-Setting Concrete set a 4 in post in a 10 in hole 2 ft deep. A 3 ft hole for a 6 ft fence needs about 4 bags. The calculator assumes 2 per post, so raise your order for deeper holes."
+  ],
+  [
+   "Should I space posts 6 ft or 8 ft apart?",
+   "8 ft matches standard 8 ft rails and needs fewer posts. Closer spacing makes a stiffer fence, which helps with heavy boards, tall fences or windy sites. Compare both in the calculator before you decide."
+  ],
+  [
+   "How deep should fence posts be?",
+   "Quikrete's instructions say about half the above-ground height, so 3 ft for a 6 ft fence. In freezing climates the hole must also reach below your local frost depth, which your building department can tell you."
+  ]
+ ],
+ "mex": "<b>Example:</b> 30 m with posts every 2.4 m, 3 rails and 14 cm pickets with no gap: 30 ÷ 2.4 = 12.5, so 13 sections and 14 posts; 13 × 3 = 39 rails; 3,000 ÷ 14 = 214.3, so 215 pickets; 14 × 2 = 28 bags of 23 kg concrete."
+}

@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the sand calculator</h2><ol><li><b>Length and width</b> of the area in feet. For an irregular shape, split it into rectangles and add the results.</li><li><b>Depth</b> in inches, measured after any compaction or screeding.</li><li><b>Density:</b> the weight of one cubic yard. The default, 1.35 tons, equals about 100 lb per cubic foot, a common figure for dry sand. Use your supplier's number if they give one.</li></ol><p>You get the volume in cubic feet and cubic yards, the weight in tons, and the number of 50 lb bags.</p><h2>The formula</h2><p>Cubic feet = length × width × depth (in) ÷ 12. Cubic yards = cubic feet ÷ 27. Tons = cubic yards × density. Bags = tons × 2,000 ÷ 50, rounded up.</p><p><b>Example:</b> a 10 × 10 ft area filled 2 in deep: 10 × 10 × 2 ÷ 12 = 16.67 cu ft, or 0.62 cu yd. At 1.35 tons per yard that is 0.83 tons, or 34 bags of 50 lb.</p><h2>How thick should the sand layer be?</h2><p>For pavers, the sand is a thin bedding layer, not a way to level the ground. The Interlocking Concrete Pavement Institute (ICPI) specifies a nominal 1 in (25 mm) screeded layer of coarse, washed concrete sand meeting ASTM C33, laid on a compacted aggregate base. Low spots belong in the base: a thicker sand bed can settle unevenly and leave dips in the pavers. Joint sand is a separate purchase. For sandboxes, pool bases and other uses, follow the product or equipment maker's depth.</p><h2>Why weight depends on moisture</h2><p>Suppliers sell bulk sand by the ton or by the cubic yard, and the conversion between the two depends on moisture and grain size. Damp sand weighs more than dry sand and can also take up more room when loose, so a yard delivered after rain may not match a dry estimate. Bagged sand is simpler: the label gives the weight, and usually the volume, of each bag.</p><h2>Which sand for which job?</h2><ul><li><b>Concrete sand</b> (coarse, washed): paver bedding and concrete mixing.</li><li><b>Polymeric sand</b>: paver joints. It is a bagged product with its own coverage chart, so it is not covered by this calculator.</li><li><b>Play sand</b>: washed and screened fine sand for sandboxes.</li><li><b>Mason sand</b>: fine sand for mortar and smooth finishes.</li></ul><h2>Sources</h2><ul><li><a href='https://www.icpi.org/'>Interlocking Concrete Pavement Institute (ICPI) Tech Spec 2: Construction of interlocking concrete pavements</a></li></ul>",
+ "faq": [
+  [
+   "How much does a cubic yard of sand weigh?",
+   "At the default density, 1.35 tons (2,700 lb) for dry sand. Wet sand weighs more. Bulk suppliers can give you the figure for their own material, and you can type it into the density box."
+  ],
+  [
+   "How many 50 lb bags make a cubic yard?",
+   "At 1.35 tons per yard, 2,700 ÷ 50 = 54 bags. Above roughly half a yard, compare the bag price with a bulk delivery, which is usually priced by the ton or the yard."
+  ],
+  [
+   "How much sand do I need for 100 sq ft of pavers?",
+   "For the standard 1 in bedding layer: 100 × 1 ÷ 12 = 8.33 cu ft, or 0.31 cu yd. That is about 0.42 tons, or 17 bags of 50 lb. Joint sand is extra."
+  ],
+  [
+   "Can I use play sand under pavers?",
+   "It is not the recommended choice. ICPI calls for coarse concrete sand meeting ASTM C33 for the bedding layer. Fine play sand is better kept for sandboxes."
+  ],
+  [
+   "Can I enter metric units?",
+   "Yes. Switch to Metric to enter metres, centimetres and tonnes per cubic metre. Results show litres, cubic metres, metric tons and 23 kg (50 lb) bags."
+  ]
+ ],
+ "mex": "<b>Example:</b> a 3 × 3 m area filled 5 cm deep: 3 × 3 × 0.05 = 0.45 m³ (450 L). At 1.6 t/m³ that is 0.72 t, or 32 bags of 23 kg."
+}

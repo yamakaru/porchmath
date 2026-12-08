@@ -1,0 +1,26 @@
+{
+ "g": "<h2>How to use the asphalt calculator</h2><ol><li><b>Length and width</b> of the paved area in feet. For a driveway with a flared apron, add the apron as a separate rectangle or triangle.</li><li><b>Compacted thickness</b> in inches: the finished thickness after rolling, which is the figure contracts should state.</li><li><b>Density:</b> pounds per cubic foot of compacted hot mix. The default, 145, is a common estimating figure; your paving contractor or plant can give the figure for their mix.</li></ol><h2>The formula</h2><p>Cubic feet = length × width × thickness (in) ÷ 12. Cubic yards = cubic feet ÷ 27. Tons = cubic feet × density ÷ 2,000. At 145 lb per cubic foot, each square yard of asphalt 1 in thick weighs about 109 lb.</p><p><b>Example:</b> a 50 × 12 ft driveway, 3 in thick: 50 × 12 × 3 ÷ 12 = 150 cu ft, or 5.56 cu yd. At 145 lb per cubic foot that is 21,750 lb, or 10.88 tons of hot mix.</p><h2>Compacted vs loose thickness</h2><p>Hot mix is spread loose and then rolled. The Ontario Asphalt Pavement Council notes that each compacted layer typically ends up about three-quarters of its loose thickness, so a 2 in finished layer starts at roughly 2.7 in. It also advises that every contract quote the compacted thickness, which is what this calculator expects, so that quotes can be compared fairly.</p><h2>How thick should a driveway be?</h2><ul><li>The Ontario council recommends at least 2 in of compacted hot mix over 6–8 in of compacted crushed aggregate, with a 2 in base course plus a 1.5 in surface course for better durability, and no more than 2 in placed in a single lift.</li><li>A Colorado Asphalt Pavement Association brief published by the Asphalt Institute calls 6–8 in of crushed aggregate base usually adequate under a 2 in bottom course and a 1.5 in surface course.</li><li>The Illinois Asphalt Pavement Association suggests 4–6 in for a full-depth asphalt driveway with no aggregate base, and 1.5–2 in for an overlay of an existing driveway.</li></ul><p>This calculator covers the asphalt only. Work out the base stone separately with the <a href='/gravel-calculator/'>gravel calculator</a>.</p><h2>Drainage and planning tips</h2><ul><li>Water ruins driveways from below. The Ontario council recommends sloping the surface about 1/4 in per foot from the crown to the edge.</li><li>Ask how the contractor will prepare and compact the subgrade and base; that matters as much as the asphalt thickness.</li><li>Plants sell hot mix by the ton, and contractors normally add a small allowance for edges and uneven base, so compare quotes on the same thickness and area.</li></ul><h2>Sources</h2><ul><li><a href='https://www.onasphalt.org/getattachment/ef59d380-c175-4d9a-96c2-471c7321bd17/ABCs-of-Driveways.pdf'>Ontario Asphalt Pavement Council: The ABCs of driveways</a></li><li><a href='https://www.asphaltinstitute.org/wp-content/uploads/Best-Practices-for-the-Use-of-Asphalt-Driveways-by-the-Colorado-APA-1.pdf'>Colorado Asphalt Pavement Association / Asphalt Institute: Driveway tech brief</a></li><li><a href='https://www.il-asphalt.org/asphalt-info/private-commercial/driveways/'>Illinois Asphalt Pavement Association: Driveways</a></li></ul>",
+ "faq": [
+  [
+   "How many tons of asphalt do I need for a driveway?",
+   "Multiply length × width × thickness, then convert to tons. A 50 × 12 ft driveway at 3 in needs about 10.9 tons at 145 lb per cubic foot."
+  ],
+  [
+   "How much area does one ton of asphalt cover?",
+   "At 145 lb per cubic foot, a ton is about 13.8 cu ft. That covers about 83 sq ft at 2 in thick, or 55 sq ft at 3 in."
+  ],
+  [
+   "Should I enter compacted or loose thickness?",
+   "Compacted. That is the finished thickness after rolling and the figure a contract should state. The loose mix is spread about a third thicker."
+  ],
+  [
+   "Is 2 inches of asphalt enough for a driveway?",
+   "The Ontario Asphalt Pavement Council treats 2 in of compacted hot mix as the minimum, over 6–8 in of compacted aggregate base. For a longer-lasting driveway it suggests a 2 in base course plus a 1.5 in surface course."
+  ],
+  [
+   "What density should I use in metric?",
+   "145 lb per cubic foot is about 2,323 kg/m³. Switch to Metric and enter your plant's figure in kg/m³; the result is shown in cubic metres and metric tons."
+  ]
+ ],
+ "mex": "<b>Example:</b> a 15 × 4 m driveway, 7.5 cm thick: 15 × 4 × 0.075 = 4.50 m³. At 2,320 kg/m³ that is about 10.44 t of hot mix."
+}
