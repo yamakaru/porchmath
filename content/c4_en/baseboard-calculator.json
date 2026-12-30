@@ -18,7 +18,7 @@
    "Yes. Switch to Metric to enter the perimeter, doorway width and piece length in meters. The result shows meters of baseboard and the number of pieces."
   ]
  ],
- "mex": "<b>Example:</b> 14.6 m perimeter − 0.9 m door = 13.7 m. Plus 10% = 15.07 m ÷ 3.66 = 4.1 → 5 pieces of 3.66 m.",
+ "mex": "<b>Example:</b> 14.6 m perimeter − 0.9 m door = 13.7 m. Plus 10% = about 15.1 m; dividing by 3.66 m gives about 4.1 → 5 pieces of 3.66 m.",
  "t": "Baseboard Calculator – Linear Feet and Pieces of Trim",
  "d": "Measure baseboard and trim: room perimeter minus doorways gives linear feet, plus waste, and the number of 8, 12 or 16 ft pieces to buy."
 }
