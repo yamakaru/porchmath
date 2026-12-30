@@ -1,0 +1,24 @@
+{
+ "g": "<h2>Which side is the length?</h2>\n<ol>\n<li><b>Deck length – direction boards run (ft)</b>: measure along the boards, from one end of a board to the other.</li>\n<li><b>Deck width (ft)</b>: measure across the boards. The rows are counted along this side.</li>\n<li><b>Board width (in, 5.5 for 5/4×6)</b>: the actual face width of one board.</li>\n<li><b>Gap between boards (in)</b>: the space left between neighboring boards.</li>\n<li><b>Board length (ft)</b>: the length of the boards you will buy.</li>\n<li><b>Waste (%)</b>: extra length for end cuts. The default is 10%.</li>\n</ol>\n<p>Swapping length and width changes the result, so check which way the boards run before you type.</p>\n<h2>The formula</h2>\n<p>Each row takes up the board width plus one gap. Rows = deck width × 12 ÷ (board width + gap), rounded up. Linear feet = rows × deck length. Boards = linear feet × (1 + waste ÷ 100) ÷ board length, rounded up. Screws = rows × (deck length × 12 ÷ 16, rounded down, + 1) × 2.</p>\n<p><b>Example:</b> a 16 × 12 ft deck with 5.5 in boards and 1/8 in gaps: 144 ÷ (5.5 + 0.125) = 144 ÷ 5.625 = 25.6, rounded up to 26 rows. Then 26 × 16 = 416 linear ft. With 10% waste, 457.6 ÷ 16 = 28.6, rounded up to 29 boards of 16 ft. The screw count is 26 × (12 + 1) × 2 = 676 screws.</p>\n<p>For a 20 × 10 ft deck with 5.5 in boards, 3/16 in gaps, 12 ft boards and 10% waste, the result is 22 rows, 440 linear ft, 41 boards and 704 screws.</p>\n<h2>Board width</h2>\n<p>Lumber is sold by nominal size, which is larger than the board you actually get. A 5/4×6 deck board has an actual face width of 5.5 in, which is why the input label gives 5.5. Composite boards have their own widths. Measure the face of the board you are buying and enter that number.</p>\n<h2>Gaps between boards</h2>\n<p>Trex explains that the gaps between deck boards let water drain and debris fall through, and notes that increasing the side-to-side gap from 3/16 in to 3/8 in lets more debris pass and makes trapped debris easier to wash out. Wood boards also change width as their moisture changes, so the gap at installation is not always the gap later on. Follow the installation guide for your decking, and enter the gap it specifies.</p>\n<h2>How the screw count works</h2>\n<p>The screw result assumes joists spaced 16 in on center and two screws wherever a board crosses a joist. If your joists are 12 in apart, or if you use hidden fasteners or clips for composite boards, the number of fasteners will be different. Screws for the frame, such as joist hangers and ledger connections, are not included.</p>\n<h2>Limits of the estimate</h2>\n<ul>\n<li>Only the decking boards are counted. Joists, beams, posts, railings and stairs are not included.</li>\n<li>Boards are assumed to run straight and parallel to one side. Diagonal layouts and patterns need more cutting and more waste.</li>\n<li>Picture-frame borders are not counted separately.</li>\n</ul>\n<h2>Common mistakes</h2>\n<ul>\n<li>Swapping the length and the width.</li>\n<li>Entering the nominal width, such as 6 in, instead of the actual 5.5 in.</li>\n<li>Setting waste to zero when boards must be cut to length or joined over a joist.</li>\n</ul>\n<p>For stairs down from the deck, the <a href=\"/stair-calculator/\">stair calculator</a> finds the number of risers and treads. If you are also planning a fence around the yard, the <a href=\"/fence-calculator/\">fence calculator</a> counts posts, rails and pickets, and the <a href=\"/square-footage-calculator/\">square footage calculator</a> gives the deck area.</p>\n<h2>Sources</h2>\n<ul><li><a href=\"https://www.trex.com/deck-ideas/how-to-space-deck-boards/\">Trex: How to Easily Space Deck Boards</a></li></ul>",
+ "faq": [
+  [
+   "How many deck boards do I need?",
+   "Divide the deck width in inches by the board width plus the gap, and round up to get the rows. Multiply by the deck length for linear feet, add waste, and divide by the board length."
+  ],
+  [
+   "What gap should I leave between deck boards?",
+   "Use the gap in the installation guide for your decking. Trex notes that widening side-to-side gaps from 3/16 in to 3/8 in lets more debris pass through."
+  ],
+  [
+   "How many screws per deck board?",
+   "With face screws and joists 16 in on center, the calculator counts two screws at each joist crossing. A 16 ft board crosses 13 joists, so it takes 26 screws."
+  ],
+  [
+   "Does the calculator include joists?",
+   "No. It counts decking boards and the screws that fasten them. Joists, beams, posts and railings are not included."
+  ]
+ ],
+ "mex": "Deck dimensions are entered in feet and inches; this page has no metric option.",
+ "t": "Deck Board Calculator – Boards, Linear Feet and Screws",
+ "d": "Plan deck boards: enter deck size, board width and gap to get rows, linear feet, the number of boards with waste, and screws at 16 in joists."
+}
