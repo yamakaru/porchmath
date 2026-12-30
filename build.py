@@ -41,6 +41,11 @@ for _f in sorted(_c4g.glob("content/c4_en/*.json")):
     _s=os.path.basename(_f)[:-5];_c=_c4j.load(open(_f,encoding="utf-8"))
     assert _s in tools and _c["g"].strip() and _c["faq"] and _c["mex"].strip(),_s
     tools[_s]["g"]=_c["g"];tools[_s]["faq"]=[tuple(x) for x in _c["faq"]];_c4mex[_s]=_c["mex"]
+    # C7c: a new English title is safe to set here, because localized pages are built from the legacy_en/ snapshot.
+    if "t" in _c: tools[_s]["t"]=_c["t"]
+    # "d" is also the card text on other pages, so the rewritten description is used only for the tool's own
+    # meta description, subtitle and JSON-LD ("d_page"), as on FileMoss.
+    if "d" in _c: tools[_s]["d_page"]=_c["d"]
 exec(open("render.py").read())
 import subprocess as _sp;_sp.run(["python3","metricize.py"],check=True)
 

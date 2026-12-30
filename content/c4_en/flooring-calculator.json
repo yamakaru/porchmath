@@ -1,0 +1,24 @@
+{
+ "g": "<h2>How to use the flooring calculator</h2>\n<ol>\n<li><b>Room length (ft)</b> and <b>Room width (ft)</b>: measure the room wall to wall.</li>\n<li><b>Waste (%) – 10 straight, 15 diagonal</b>: extra flooring for cuts at the ends of rows and around obstacles. The label suggests 10% for straight layouts and 15% for diagonal ones.</li>\n<li><b>Sq ft per box</b>: the coverage printed on the box. The default is 20.</li>\n</ol>\n<p>The results show the floor area, the area including waste, the number of boxes, and the underlayment area.</p>\n<h2>The formula</h2>\n<p>Floor area = length × width. Area including waste = floor area × (1 + waste ÷ 100). Boxes = area including waste ÷ square feet per box, rounded up. Underlayment = floor area, rounded up to a whole square foot.</p>\n<p><b>Example:</b> a 15 × 12 ft room is 180.0 sq ft. With 10% waste, 180 × 1.10 = 198.0 sq ft. At 20 sq ft per box, 198 ÷ 20 = 9.9, rounded up to 10 boxes. The underlayment result is 180 sq ft.</p>\n<p>For an 18 × 14 ft room, the floor area is 252.0 sq ft, and 10% waste brings it to 277.2 sq ft. If the boxes cover 23.5 sq ft each, 277.2 ÷ 23.5 = 11.8, rounded up to 12 boxes.</p>\n<h2>How much waste to add</h2>\n<p>Each row usually ends with a cut piece, and the offcut can sometimes start the next row if it is long enough. Waste also covers planks damaged during installation and cuts around doorways, vents and cabinets. Use the label's guide of 10% for straight layouts and 15% for diagonal layouts, and add more for rooms with many angles or closets.</p>\n<h2>Square feet per box</h2>\n<p>The note under the results says the default of 20 sq ft per box is typical for laminate and vinyl plank. Coverage still varies by product, plank size and brand, so read the carton and enter its figure. A small difference per box adds up over a large floor.</p>\n<h2>Underlayment</h2>\n<p>The underlayment result equals the floor area and does not include waste. If you want extra for overlaps and trimming, add it yourself. Some laminate and vinyl products come with padding already attached, so check the product before buying a separate roll.</p>\n<h2>Several rooms at once</h2>\n<p>For more than one room, calculate each room and add the areas including waste, then divide by the coverage per box once at the end. Adding box counts room by room can round up several times and overstate the order. Buy all the boxes from the same production lot so the color and finish match from room to room.</p>\n<h2>Limits of the estimate</h2>\n<ul>\n<li>Only rectangular rooms are covered. Split an irregular room into rectangles and add the areas.</li>\n<li>Transition strips, moldings and quarter round are not included.</li>\n<li>The calculator does not check subfloor flatness or moisture requirements.</li>\n</ul>\n<h2>Common mistakes</h2>\n<ul>\n<li>Mixing feet and inches. A room 12 ft 6 in long is 12.5 ft.</li>\n<li>Forgetting the waste allowance.</li>\n<li>Using the coverage per box of a different product.</li>\n</ul>\n<p>For ceramic or porcelain tile, use the <a href=\"/tile-calculator/\">tile calculator</a>, which counts tiles and boxes. The <a href=\"/baseboard-calculator/\">baseboard calculator</a> estimates the trim around the room, and the <a href=\"/square-footage-calculator/\">square footage calculator</a> helps add up several rooms.</p>",
+ "faq": [
+  [
+   "How many boxes of flooring do I need?",
+   "Multiply the room length by the width, add the waste percentage, divide by the square feet per box and round up. A 15 × 12 ft room with 10% waste needs 198 sq ft, or 10 boxes at 20 sq ft each."
+  ],
+  [
+   "How much extra flooring should I buy?",
+   "The waste label suggests 10% for straight layouts and 15% for diagonal layouts. Rooms with many cuts may need more."
+  ],
+  [
+   "How many square feet are in a box of laminate?",
+   "It depends on the product. Read the coverage printed on the carton and enter it in Sq ft per box; the default of 20 is typical for laminate and vinyl plank."
+  ],
+  [
+   "Do I need underlayment?",
+   "Many laminate and some vinyl floors need an underlayment unless padding is already attached. Check the manufacturer's instructions. The underlayment result equals the floor area without waste."
+  ]
+ ],
+ "mex": "<b>Example:</b> 4.5 × 3.6 m = 16.2 m². Plus 10% = 17.82 m² ÷ 1.86 m² per box = 9.6 → 10 boxes.",
+ "t": "Flooring Calculator – Boxes of Laminate, Vinyl or Wood",
+ "d": "Find how many boxes of laminate, vinyl plank or engineered wood flooring you need: room size, waste for cuts, square feet per box and underlayment."
+}
